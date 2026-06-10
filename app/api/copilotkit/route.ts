@@ -22,7 +22,7 @@ const openai = new OpenAI({
 });
 
 const adapter = new DeepSeekAdapter({
-  model: "deepseek-chat",
+  model: "deepseek-v4-flash",
   openai,
 });
 
